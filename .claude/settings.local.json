@@ -6,7 +6,10 @@
       "Bash(npm install)",
       "Bash(npm run build:*)",
       "WebFetch(domain:unsplash.com)",
-      "Bash(git add:*)"
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git remote add:*)",
+      "Bash(git push:*)"
     ],
     "deny": [],
     "ask": []
